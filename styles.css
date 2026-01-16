@@ -1,0 +1,114 @@
+:root {
+  --philovoid-bg: #0A0A0C;
+  --philovoid-text: #c8c8d0;
+  --philovoid-border: #2a2a30;
+  --philovoid-accent: #7b61ff;
+  --philovoid-user-bg: #1a1a1e;
+  --philovoid-ai-bg: #121214;
+  --philovoid-error: #ff5555;
+  --philovoid-font-serif: 'EB Garamond', serif;
+  --philovoid-font-mono: 'IBM Plex Mono', monospace;
+}
+
+.philovoid-view {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--philovoid-bg);
+  font-family: var(--philovoid-font-serif);
+  color: var(--philovoid-text);
+}
+
+.philovoid-chat-container {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--philovoid-border) var(--philovoid-bg);
+}
+
+.philovoid-message-wrapper {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.philovoid-message-user { align-items: flex-end; }
+.philovoid-message-ai, .philovoid-message-system { align-items: flex-start; }
+
+.philovoid-message-content {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.philovoid-message-user .philovoid-message-content {
+  background-color: var(--philovoid-user-bg);
+  border: 1px solid var(--philovoid-border);
+  border-bottom-right-radius: 2px;
+}
+
+.philovoid-message-ai .philovoid-message-content {
+  background-color: var(--philovoid-ai-bg);
+  border: 1px solid transparent;
+  border-left: 2px solid var(--philovoid-accent);
+  border-bottom-left-radius: 2px;
+}
+
+.philovoid-message-system .philovoid-message-content {
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  font-style: italic;
+  color: #777;
+  background: none;
+  font-size: 13px;
+}
+
+.philovoid-error {
+    color: var(--philovoid-error) !important;
+    border-color: var(--philovoid-error) !important;
+}
+
+.philovoid-input-form {
+  display: flex;
+  padding: 8px;
+  border-top: 1px solid var(--philovoid-border);
+}
+
+.philovoid-input-textarea {
+  flex-grow: 1;
+  background-color: var(--philovoid-user-bg);
+  color: var(--philovoid-text);
+  border: 1px solid var(--philovoid-border);
+  border-radius: 8px;
+  padding: 10px;
+  font-family: var(--philovoid-font-mono);
+  font-size: 14px;
+  resize: none;
+  min-height: 40px;
+  max-height: 200px;
+}
+
+.philovoid-input-textarea:focus {
+  outline: none;
+  border-color: var(--philovoid-accent);
+  box-shadow: 0 0 0 2px rgba(123, 97, 255, 0.3);
+}
+
+.philovoid-input-button {
+  margin-left: 8px;
+  background-color: var(--philovoid-accent);
+  color: #fff;
+  border: none;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-family: var(--philovoid-font-mono);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.philovoid-input-button:hover { background-color: #917aff; }

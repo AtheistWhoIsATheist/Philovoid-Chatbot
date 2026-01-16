@@ -1,0 +1,12 @@
+{
+  "id": "philovoid",
+  "name": "PHILOVOID – Recursive Ontological Companion",
+  "version": "0.4.0",
+  "minAppVersion": "1.5.0",
+  "description": "A vault-aware AI symbiote for philosophical inquiry, recursive deconstruction, and conceptual synthesis.",
+  "author": "Professor Nihil / o3",
+  "authorUrl": "https://void.local",
+  "isDesktopOnly": true,
+  "main": "main.js",
+  "css": "styles.css"
+}
